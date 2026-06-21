@@ -1,0 +1,15 @@
+.hero { padding: 140px 0 80px; background: linear-gradient(135deg, #111111 0%, #1f1f1f 60%, #2a1f08 100%); position: relative; }
+.hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 70% 50%, rgba(200,150,12,0.07) 0%, transparent 65%); }
+
+.cultureCard { background: #fff; border-radius: 14px; padding: 28px; border: 1px solid rgba(0,0,0,0.06); box-shadow: 0 2px 8px rgba(0,0,0,0.04); transition: all 0.3s; height: 100%; }
+.cultureCard:hover { transform: translateY(-4px); box-shadow: 0 10px 36px rgba(0,0,0,0.1); border-color: rgba(200,150,12,0.2); }
+.cultureTitle { font-family: 'Outfit', sans-serif; font-size: 17px; font-weight: 700; color: #1A1A1A; margin-bottom: 8px; }
+.cultureDesc { font-size: 14px; color: #595959; line-height: 1.7; }
+
+.tableWrap { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 2px 16px rgba(0,0,0,0.06); }
+
+.formIntro { font-size: 15px; color: #595959; line-height: 1.8; margin-bottom: 24px; }
+.emailLink { display: block; color: #0B65B5; font-size: 14px; font-weight: 600; text-decoration: none; }
+.emailLink:hover { text-decoration: underline; }
+
+.formCard { background: #fff; border-radius: 16px; padding: 36px; box-shadow: 0 4px 20px rgba(0,0,0,0.07); border: 1px solid rgba(0,0,0,0.06); }
